@@ -1,0 +1,171 @@
+{
+ "id": "w242",
+ "repo": "sahajo",
+ "repository": "https://github.com/boku-kai/sahajo",
+ "title": "乍把帖",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852184",
+   "title": "行書乍把帖",
+   "year": 1881,
+   "source": "https://dl.ndl.go.jp/pid/852184",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852184/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852184/images/001.jpg",
+     "thumb": "ndl/852184/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000001",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      106,
+      167,
+      2700,
+      3089
+     ]
+    },
+    {
+     "file": "ndl/852184/images/002.jpg",
+     "thumb": "ndl/852184/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000002",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      90,
+      167,
+      2716,
+      3089
+     ]
+    },
+    {
+     "file": "ndl/852184/images/003.jpg",
+     "thumb": "ndl/852184/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000003",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      84,
+      171,
+      2719,
+      3086
+     ]
+    },
+    {
+     "file": "ndl/852184/images/004.jpg",
+     "thumb": "ndl/852184/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000004",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      100,
+      180,
+      2703,
+      3089
+     ]
+    },
+    {
+     "file": "ndl/852184/images/005.jpg",
+     "thumb": "ndl/852184/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000005",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      93,
+      158,
+      2722,
+      3089
+     ]
+    },
+    {
+     "file": "ndl/852184/images/006.jpg",
+     "thumb": "ndl/852184/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000006",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      90,
+      161,
+      2716,
+      3089
+     ]
+    },
+    {
+     "file": "ndl/852184/images/007.jpg",
+     "thumb": "ndl/852184/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000007",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      106,
+      158,
+      2706,
+      3089
+     ]
+    },
+    {
+     "file": "ndl/852184/images/008.jpg",
+     "thumb": "ndl/852184/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000008",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      97,
+      142,
+      2722,
+      3086
+     ]
+    },
+    {
+     "file": "ndl/852184/images/009.jpg",
+     "thumb": "ndl/852184/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852184/R0000009",
+     "width": 3218,
+     "height": 3355,
+     "rect": [
+      103,
+      138,
+      2716,
+      3089
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 104,
+  "books": [
+   {
+    "book": "乍把帖 (1881 年の刊本)",
+    "year": "1881",
+    "source": "https://dl.ndl.go.jp/pid/852184",
+    "holder": "国立国会図書館",
+    "count": 104,
+    "scripts": {
+     "行書": 104
+    }
+   }
+  ]
+ }
+}
